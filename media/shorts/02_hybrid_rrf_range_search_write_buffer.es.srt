@@ -1,0 +1,15 @@
+1
+00:00:02,000 --> 00:00:09,536
+En el episodio uno vimos el ORM vectorial con FieldVector. Hoy aceleramos la ingesta y la búsqueda en Milvus.
+
+2
+00:00:09,886 --> 00:00:18,046
+WriteBuffer agrupa escrituras en segundo plano cada veinticinco milisegundos o cincuenta elementos, reduciendo viajes de red sin bloquear tu hilo principal.
+
+3
+00:00:18,396 --> 00:00:27,948
+Para recuperar contexto preciso, search_hybrid combina vectores con RRFRanker y top_k cinco, mientras search_range filtra por radio cero punto ocho.
+
+4
+00:00:28,298 --> 00:00:35,498
+En el episodio tres auditamos cada operación con ForensicAuditDispatcher, exportación a SQLite y WPipe.
