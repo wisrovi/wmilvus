@@ -1,0 +1,11 @@
+1
+00:00:02,000 --> 00:00:14,072
+En esta serie recorrimos wmilvus cero punto cuatro punto ocho: FieldVector con Pydantic, WriteBuffer de veinticinco milisegundos y cincuenta ítems, auditoría forense, export_to_sqlite y WMilvusIngestStep.
+
+2
+00:00:14,422 --> 00:00:24,550
+Lo siguiente en la hoja de ruta es ampliar la cobertura más allá del sesenta y ocho por ciento actual y reforzar la integración nativa con la suite corporativa w*.
+
+3
+00:00:24,900 --> 00:00:31,956
+Instálalo hoy con pip install wmilvus igual a cero punto cuatro punto ocho y explora los dieciocho ejemplos en GitHub.
