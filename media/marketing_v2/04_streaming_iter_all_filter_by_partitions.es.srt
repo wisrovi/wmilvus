@@ -1,0 +1,15 @@
+1
+00:00:02,000 --> 00:00:12,152
+Cargar colecciones Milvus completas en memoria puede tumbar tus workers. En wmilvus cero punto cuatro punto ocho usamos iter_all con lotes de mil elementos y cierre automático del cursor.
+
+2
+00:00:12,502 --> 00:00:23,566
+Además, build_filter_expr traduce nueve operadores seguros como eq, gte, like, contains e in para filter_by con límite por defecto de cien filas.
+
+3
+00:00:23,916 --> 00:00:34,020
+Cuatro rutas clave soportan partition_names para aislar consultas y borrados con delete_by_expr, mientras add_collection_field permite evolucionar el esquema.
+
+4
+00:00:34,370 --> 00:00:41,930
+En el episodio cinco vemos el CLI de Click con ping e inspect, AsyncWMilvus y los treinta y ocho tests verificados.
