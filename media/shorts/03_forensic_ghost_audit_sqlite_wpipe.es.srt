@@ -1,0 +1,15 @@
+1
+00:00:02,000 --> 00:00:11,648
+En el episodio anterior vimos WriteBuffer de veinticinco milisegundos y búsqueda híbrida RRF. Hoy cerramos con trazabilidad forense y pipelines.
+
+2
+00:00:11,998 --> 00:00:20,590
+ForensicAuditDispatcher registra cada inserción, actualización y borrado lógico o físico en segundo plano cada veinticinco milisegundos y lotes de cincuenta.
+
+3
+00:00:20,940 --> 00:00:31,140
+Además, export_to_sqlite permite respaldos portables de hasta diez mil registros mediante wsqlite, y WMilvusIngestStep integra ingesta por lotes de mil vectores en WPipe.
+
+4
+00:00:31,490 --> 00:00:39,338
+Todo respaldado por treinta y ocho tests y sesenta y ocho por ciento de cobertura real. En el cierre vemos qué viene después.
