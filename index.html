@@ -394,6 +394,7 @@
                 <li><a href="#features">Features</a></li>
                 <li><a href="#examples">Examples</a></li>
                 <li><a href="#tech-stack">Tech Stack</a></li>
+                <li><a href="#videos-articles">Videos &amp; Articles</a></li>
                 <li><a href="#testing">Testing</a></li>
             </ul>
             <a href="https://github.com/wisrovi/wmilvus" target="_blank" class="btn-github">
@@ -623,6 +624,134 @@ print(f<span class="str">"Audit log entries: {len(logs)}"</span>)</pre>
         </div>
     </section>
 
+    <!-- Videos & Articles (Studio v2 Marketing) -->
+    <section id="videos-articles">
+        <div class="container">
+            <div class="section-header">
+                <span>Studio v2 · Verified v0.4.8</span>
+                <h2>Videos, Charts &amp; <span class="gradient-text">Technical Articles</span></h2>
+                <p style="color: var(--text-dim); max-width: 760px; margin: 1rem auto 1.5rem;">
+                    6 Studio v2 episodic demos (16:9 &amp; 9:16 Shorts), 5 verified matplotlib benchmarks, and 10 bilingual A6 LinkedIn companion PDFs — backed by <strong>38 pytest tests</strong> and <strong>68% statement coverage (1,041 / 1,526 stmts)</strong>.
+                </p>
+                <div class="hero-actions" style="margin-bottom: 0;">
+                    <code class="btn-copy" onclick="copyPip(this)">
+                        <i class="fa-solid fa-terminal" style="color: var(--primary);"></i>
+                        <span>pip install wmilvus==0.4.8</span>
+                        <i class="fa-regular fa-copy" style="color: var(--text-dim);"></i>
+                    </code>
+                </div>
+            </div>
+
+            <div class="features-grid" style="margin-bottom: 2.5rem;">
+                <div class="feature-card" style="padding: 1.5rem;">
+                    <video controls preload="metadata" poster="https://raw.githubusercontent.com/wisrovi/wmilvus/main/assets/thumbs_v2/01_pydantic_vector_orm_hnsw.jpg" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border); background: #020617;">
+                        <source src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/media/marketing_v2/01_pydantic_vector_orm_hnsw.mp4" type="video/mp4">
+                    </video>
+                    <span style="color: var(--primary); font-size: 0.78rem; font-weight: 700; text-transform: uppercase;">Ep. 1/3 · Vector ORM</span>
+                    <h3 style="margin-top: 0.35rem;">Pydantic v2 FieldVector &amp; HNSW</h3>
+                    <p>Type-safe schemas with <code>FieldVector</code>, 5 <code>MetricType</code> / <code>IndexType</code> enums, <code>WMilvus</code> &amp; <code>AsyncWMilvus</code>, and 18 examples.</p>
+                </div>
+
+                <div class="feature-card" style="padding: 1.5rem;">
+                    <video controls preload="metadata" poster="https://raw.githubusercontent.com/wisrovi/wmilvus/main/assets/thumbs_v2/02_hybrid_rrf_range_search_write_buffer.jpg" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border); background: #020617;">
+                        <source src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/media/marketing_v2/02_hybrid_rrf_range_search_write_buffer.mp4" type="video/mp4">
+                    </video>
+                    <span style="color: var(--primary); font-size: 0.78rem; font-weight: 700; text-transform: uppercase;">Ep. 2/3 · Search &amp; Buffering</span>
+                    <h3 style="margin-top: 0.35rem;">Hybrid RRF, Range Search &amp; WriteBuffer</h3>
+                    <p>Background <code>WriteBuffer</code> coalescing (25 ms / 50 items), <code>search_hybrid</code> with <code>RRFRanker</code>, and <code>search_range</code> (radius 0.8).</p>
+                </div>
+
+                <div class="feature-card" style="padding: 1.5rem;">
+                    <video controls preload="metadata" poster="https://raw.githubusercontent.com/wisrovi/wmilvus/main/assets/thumbs_v2/03_forensic_ghost_audit_sqlite_wpipe.jpg" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border); background: #020617;">
+                        <source src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/media/marketing_v2/03_forensic_ghost_audit_sqlite_wpipe.mp4" type="video/mp4">
+                    </video>
+                    <span style="color: var(--primary); font-size: 0.78rem; font-weight: 700; text-transform: uppercase;">Ep. 3/3 · Audit &amp; Pipelines</span>
+                    <h3 style="margin-top: 0.35rem;">Forensic Audit, WSQLite &amp; WPipe</h3>
+                    <p><code>ForensicAuditDispatcher</code> (25 ms / 50), <code>export_to_sqlite</code> (10,000 limit) via <code>wsqlite</code>, and <code>WMilvusIngestStep</code> (1,000 batch).</p>
+                </div>
+
+                <div class="feature-card" style="padding: 1.5rem;">
+                    <video controls preload="metadata" poster="https://raw.githubusercontent.com/wisrovi/wmilvus/main/assets/thumbs_v2/04_streaming_iter_all_filter_by_partitions.jpg" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border); background: #020617;">
+                        <source src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/media/marketing_v2/04_streaming_iter_all_filter_by_partitions.mp4" type="video/mp4">
+                    </video>
+                    <span style="color: var(--primary); font-size: 0.78rem; font-weight: 700; text-transform: uppercase;">Ep. 4/5 · Streaming &amp; Partitions</span>
+                    <h3 style="margin-top: 0.35rem;">Streaming iter_all(), Filters &amp; Partitions</h3>
+                    <p><code>iter_all(batch_size=1000)</code> cursor streaming, <code>build_filter_expr</code> (9 operators), <code>partition_names</code> routing, and <code>delete_by_expr</code>.</p>
+                </div>
+
+                <div class="feature-card" style="padding: 1.5rem;">
+                    <video controls preload="metadata" poster="https://raw.githubusercontent.com/wisrovi/wmilvus/main/assets/thumbs_v2/05_cli_async_client_38_unit_tests.jpg" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border); background: #020617;">
+                        <source src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/media/marketing_v2/05_cli_async_client_38_unit_tests.mp4" type="video/mp4">
+                    </video>
+                    <span style="color: var(--primary); font-size: 0.78rem; font-weight: 700; text-transform: uppercase;">Ep. 5/5 · CLI, Async &amp; Tests</span>
+                    <h3 style="margin-top: 0.35rem;">Click CLI, AsyncWMilvus &amp; 38 Tests</h3>
+                    <p><code>wmilvus ping</code> / <code>inspect</code>, non-blocking <code>AsyncWMilvus</code> via <code>asyncio.to_thread</code>, and 38 pytest tests (68% coverage).</p>
+                </div>
+
+                <div class="feature-card" style="padding: 1.5rem;">
+                    <video controls preload="metadata" poster="https://raw.githubusercontent.com/wisrovi/wmilvus/main/assets/thumbs_v2/99_Lo_Que_Viene_Despues_wmilvus.jpg" style="width: 100%; border-radius: 12px; margin-bottom: 1rem; border: 1px solid var(--border); background: #020617;">
+                        <source src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/media/marketing_v2/99_Lo_Que_Viene_Despues_wmilvus.mp4" type="video/mp4">
+                    </video>
+                    <span style="color: var(--accent); font-size: 0.78rem; font-weight: 700; text-transform: uppercase;">Roadmap · Teaser</span>
+                    <h3 style="margin-top: 0.35rem;">Lo Que Viene Después en wmilvus</h3>
+                    <p>Verified v0.4.8 baseline recap and upcoming enhancements across the <code>w*</code> ecosystem.</p>
+                </div>
+            </div>
+
+            <div class="features-grid" style="margin-bottom: 2.5rem;">
+                <div class="feature-card" style="padding: 1.25rem;">
+                    <img src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/assets/charts/01_pydantic_vector_orm_hnsw.png" alt="Pydantic Vector ORM & HNSW Chart" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 0.9rem; border: 1px solid var(--border);">
+                    <h4>Chart 01 · Vector ORM &amp; Coverage</h4>
+                    <p style="margin-top: 0.35rem;">5 MetricType, 5 IndexType, 18 examples, 38 tests (68% coverage).</p>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 0.9rem; flex-wrap: wrap;">
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/01_pydantic_vector_orm_hnsw/companion_en.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (EN)</a>
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/01_pydantic_vector_orm_hnsw/companion_es.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (ES)</a>
+                    </div>
+                </div>
+
+                <div class="feature-card" style="padding: 1.25rem;">
+                    <img src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/assets/charts/02_hybrid_rrf_range_search_write_buffer.png" alt="Hybrid RRF, Range Search & WriteBuffer Chart" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 0.9rem; border: 1px solid var(--border);">
+                    <h4>Chart 02 · WriteBuffer &amp; Hybrid RRF</h4>
+                    <p style="margin-top: 0.35rem;">WriteBuffer (25.0 ms / 50 items), RRFRanker, radius=0.8, efConstruction=200.</p>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 0.9rem; flex-wrap: wrap;">
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/02_hybrid_rrf_range_search_write_buffer/companion_en.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (EN)</a>
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/02_hybrid_rrf_range_search_write_buffer/companion_es.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (ES)</a>
+                    </div>
+                </div>
+
+                <div class="feature-card" style="padding: 1.25rem;">
+                    <img src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/assets/charts/03_forensic_ghost_audit_sqlite_wpipe.png" alt="Forensic Audit, WSQLite & WPipe Chart" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 0.9rem; border: 1px solid var(--border);">
+                    <h4>Chart 03 · Forensic Audit &amp; WSQLite</h4>
+                    <p style="margin-top: 0.35rem;">1,041 / 1,526 stmts covered, <code>export_to_sqlite</code> (10k), <code>WMilvusIngestStep</code> (1k).</p>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 0.9rem; flex-wrap: wrap;">
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/03_forensic_ghost_audit_sqlite_wpipe/companion_en.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (EN)</a>
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/03_forensic_ghost_audit_sqlite_wpipe/companion_es.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (ES)</a>
+                    </div>
+                </div>
+
+                <div class="feature-card" style="padding: 1.25rem;">
+                    <img src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/assets/charts/04_streaming_iter_all_filter_by_partitions.png" alt="Streaming iter_all, build_filter_expr & Partition Routing Chart" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 0.9rem; border: 1px solid var(--border);">
+                    <h4>Chart 04 · Streaming &amp; Partitions</h4>
+                    <p style="margin-top: 0.35rem;"><code>iter_all(1000)</code>, <code>filter_by(100)</code>, 9 <code>build_filter_expr</code> operators, 4 partition-aware paths.</p>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 0.9rem; flex-wrap: wrap;">
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/04_streaming_iter_all_filter_partitions/companion_en.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (EN)</a>
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/04_streaming_iter_all_filter_partitions/companion_es.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (ES)</a>
+                    </div>
+                </div>
+
+                <div class="feature-card" style="padding: 1.25rem;">
+                    <img src="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/assets/charts/05_cli_async_client_38_unit_tests.png" alt="CLI, AsyncWMilvus, ConnectionManager & 38 Tests Chart" loading="lazy" style="width: 100%; border-radius: 10px; margin-bottom: 0.9rem; border: 1px solid var(--border);">
+                    <h4>Chart 05 · CLI, Async &amp; 38 Tests</h4>
+                    <p style="margin-top: 0.35rem;"><code>wmilvus ping</code>/<code>inspect</code> (port 19530), <code>AsyncWMilvus</code>, 38 tests (1,041 / 1,526 stmts).</p>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 0.9rem; flex-wrap: wrap;">
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/05_cli_async_milvus_38_unit_tests/companion_en.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (EN)</a>
+                        <a href="https://raw.githubusercontent.com/wisrovi/wmilvus/main/marketing/LinkedIn/05_cli_async_milvus_38_unit_tests/companion_es.pdf" target="_blank" class="btn-github"><i class="fa-solid fa-file-pdf"></i> A6 PDF (ES)</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer>
         <div class="container">
@@ -651,6 +780,18 @@ print(f<span class="str">"Audit log entries: {len(logs)}"</span>)</pre>
             setTimeout(() => {
                 icon.className = 'fa-regular fa-copy';
             }, 2000);
+        }
+
+        function copyPip(btn) {
+            navigator.clipboard.writeText('pip install wmilvus==0.4.8');
+            const icons = btn.querySelectorAll('i');
+            const icon = icons[icons.length - 1];
+            if (icon) {
+                icon.className = 'fa-solid fa-check';
+                setTimeout(() => {
+                    icon.className = 'fa-regular fa-copy';
+                }, 2000);
+            }
         }
 
         // Code Tabs Switcher
