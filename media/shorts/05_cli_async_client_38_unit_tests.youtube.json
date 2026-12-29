@@ -1,0 +1,30 @@
+{
+  "title": "CLI Click ping/inspect, AsyncWMilvus y 38 Tests (68% Cov) | wmilvus v0.4.8 Ep. 5/5 #Shorts",
+  "series": "wmilvus v0.4.8",
+  "episode": "Ep. 5/5",
+  "duration_s": 42.03,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "CLI Click (ping/inspect), AsyncWMilvus y 38 Tests"
+    },
+    {
+      "time": "00:19",
+      "title": "38 Tests Unitarios y 68% Cobertura"
+    }
+  ],
+  "docker_run": "pip install wmilvus==0.4.8",
+  "doi": "https://github.com/wisrovi/wmilvus",
+  "pinned_comment": "Prueba wOS en 10 segundos:\npip install wmilvus==0.4.8\n\nPaper IEEE & DOI Zenodo: https://github.com/wisrovi/wmilvus\nSiguiente episodio: https://github.com/wisrovi/wmilvus",
+  "tags": [
+    "wmilvus",
+    "Milvus",
+    "AsyncIO",
+    "Click",
+    "Pytest",
+    "Python",
+    "Shorts"
+  ]
+}
