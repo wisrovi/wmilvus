@@ -1,0 +1,15 @@
+1
+00:00:02,000 --> 00:00:11,048
+Para no bloquear el event loop en FastAPI, AsyncWMilvus delega operaciones con asyncio punto to_thread junto a ConnectionManager en el puerto diecinueve mil quinientos treinta.
+
+2
+00:00:11,398 --> 00:00:19,174
+Y desde terminal, el CLI de Click ofrece wmilvus ping y wmilvus inspect para verificar conectividad y esquemas al instante.
+
+3
+00:00:19,524 --> 00:00:29,964
+Todo está respaldado por treinta y ocho tests unitarios en tests barra test_wmilvus punto py con sesenta y ocho por ciento de cobertura, mil cuarenta y una de mil quinientas veintiséis sentencias.
+
+4
+00:00:30,314 --> 00:00:37,682
+Instálalo con pip install wmilvus igual a cero punto cuatro punto ocho y explora las dieciocho carpetas de ejemplos en GitHub.
