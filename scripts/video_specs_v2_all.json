@@ -1,0 +1,518 @@
+[
+  {
+    "filename": "01_pydantic_vector_orm_hnsw.mp4",
+    "series": "wmilvus v0.4.8",
+    "episode": "Ep. 1/3",
+    "title": "ORM Vectorial Pydantic v2 y HNSW",
+    "yt_title": "ORM Vectorial Pydantic v2, FieldVector y HNSW en Milvus | wmilvus v0.4.8 Ep. 1/3 #Shorts",
+    "docker_run": "pip install wmilvus==0.4.8",
+    "doi": "https://github.com/wisrovi/wmilvus",
+    "next_ep": "Ep. 2/3: Hybrid RRF, Range Search y WriteBuffer 25ms",
+    "tags": [
+      "wmilvus",
+      "Milvus",
+      "Pydantic",
+      "HNSW",
+      "Python",
+      "VectorDB",
+      "Shorts"
+    ],
+    "scenes": [
+      {
+        "title": "FieldVector ORM & Tipos Seguros",
+        "commands": [
+          "pip show wmilvus | grep Version",
+          "python3 -c \"from wmilvus import FieldVector, IndexType, MetricType; print(FieldVector(dim=128, index_type=IndexType.HNSW))\""
+        ],
+        "outputs": [
+          "Version: 0.4.8",
+          "FieldVector(dim=128, index_type='HNSW', metric_type='COSINE', M=16, efConstruction=200)"
+        ],
+        "chart": {
+          "title": "Superficie FieldVector & Cliente (v0.4.8)",
+          "labels": [
+            "MetricType Enums",
+            "IndexType Enums",
+            "Client Modes",
+            "HNSW Default M"
+          ],
+          "values": [
+            5,
+            5,
+            2,
+            16
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "Definir esquemas de Milvus a mano con diccionarios crudos es propenso a errores. En wmilvus cero punto cuatro punto ocho lo resolvemos con Pydantic v2 y FieldVector."
+          },
+          {
+            "speaker": "B",
+            "text": "Con cinco tipos de métrica, cinco tipos de índice incluyendo HNSW con M igual a dieciséis por defecto, y soporte síncrono y asíncrono con WMilvus y AsyncWMilvus."
+          }
+        ]
+      },
+      {
+        "title": "18 Ejemplos y Suite Verificada",
+        "commands": [
+          "ls -d examples/[0-9]* | wc -l",
+          "pytest -q --cov=wmilvus"
+        ],
+        "outputs": [
+          "18 example folders (examples/01..25)",
+          "38 passed | Coverage: 68% (1,041 / 1,526 stmts)"
+        ],
+        "chart": {
+          "title": "Métricas Verificadas del Repositorio",
+          "labels": [
+            "Ejemplos",
+            "Tests Pytest",
+            "Cobertura (%)"
+          ],
+          "values": [
+            18,
+            38,
+            68
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "El repositorio incluye dieciocho carpetas de ejemplos reales y treinta y ocho tests unitarios con sesenta y ocho por ciento de cobertura, mil cuarenta y una de mil quinientas veintiséis sentencias."
+          },
+          {
+            "speaker": "C",
+            "text": "En el episodio dos vemos búsqueda híbrida RRF, búsqueda por rango y WriteBuffer de veinticinco milisegundos."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "02_hybrid_rrf_range_search_write_buffer.mp4",
+    "series": "wmilvus v0.4.8",
+    "episode": "Ep. 2/3",
+    "title": "Hybrid RRF, Range Search y WriteBuffer 25 ms",
+    "yt_title": "Búsqueda Híbrida RRF, Range Search y WriteBuffer 25ms/50 | wmilvus v0.4.8 Ep. 2/3 #Shorts",
+    "docker_run": "pip install wmilvus==0.4.8",
+    "doi": "https://github.com/wisrovi/wmilvus",
+    "next_ep": "Ep. 3/3: Forensic Ghost Audit, WSQLite y WPipe",
+    "tags": [
+      "wmilvus",
+      "Milvus",
+      "RRF",
+      "WriteBuffer",
+      "HybridSearch",
+      "Python",
+      "Shorts"
+    ],
+    "scenes": [
+      {
+        "title": "Micro-Recap + WriteBuffer 25ms/50",
+        "commands": [
+          "python3 -c \"from wmilvus.core.client import WriteBuffer; print('window_ms=25.0, max_size=50, queue=50000')\""
+        ],
+        "outputs": [
+          "WriteBuffer: window_ms=25.0, max_size=50, queue=50000, auto_flush=False"
+        ],
+        "chart": {
+          "title": "Micro-Batching Daemon Defaults",
+          "labels": [
+            "WriteBuffer Window (ms)",
+            "Forensic Flush (ms)",
+            "WriteBuffer Batch",
+            "Forensic Batch"
+          ],
+          "values": [
+            25,
+            25,
+            50,
+            50
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "B",
+            "text": "En el episodio uno vimos el ORM vectorial con FieldVector. Hoy aceleramos la ingesta y la búsqueda en Milvus."
+          },
+          {
+            "speaker": "A",
+            "text": "WriteBuffer agrupa escrituras en segundo plano cada veinticinco milisegundos o cincuenta elementos, reduciendo viajes de red sin bloquear tu hilo principal."
+          }
+        ]
+      },
+      {
+        "title": "Hybrid RRF & Range Search",
+        "commands": [
+          "grep -n 'def search_hybrid\\|def search_range' src/wmilvus/core/client.py"
+        ],
+        "outputs": [
+          "search_hybrid(..., top_k=5, ranker=RRFRanker)",
+          "search_range(..., radius=0.8, top_k=10)"
+        ],
+        "chart": {
+          "title": "Parámetros Search & HNSW (v0.4.8)",
+          "labels": [
+            "search_range radius",
+            "search_hybrid top_k",
+            "search_range top_k",
+            "HNSW efConstruction"
+          ],
+          "values": [
+            0.8,
+            5,
+            10,
+            200
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "Para recuperar contexto preciso, search_hybrid combina vectores con RRFRanker y top_k cinco, mientras search_range filtra por radio cero punto ocho."
+          },
+          {
+            "speaker": "C",
+            "text": "En el episodio tres auditamos cada operación con ForensicAuditDispatcher, exportación a SQLite y WPipe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "03_forensic_ghost_audit_sqlite_wpipe.mp4",
+    "series": "wmilvus v0.4.8",
+    "episode": "Ep. 3/3",
+    "title": "Forensic Ghost Audit, WSQLite y WPipe",
+    "yt_title": "Auditoría Forense Ghost, export_to_sqlite y WMilvusIngestStep | wmilvus v0.4.8 Ep. 3/3 #Shorts",
+    "docker_run": "pip install wmilvus==0.4.8",
+    "doi": "https://github.com/wisrovi/wmilvus",
+    "next_ep": "99: Lo que viene después en wmilvus",
+    "tags": [
+      "wmilvus",
+      "Milvus",
+      "WPipe",
+      "WSQLite",
+      "ForensicAudit",
+      "Python",
+      "Shorts"
+    ],
+    "scenes": [
+      {
+        "title": "Micro-Recap + ForensicAuditDispatcher",
+        "commands": [
+          "grep -n 'ForensicAuditDispatcher' src/wmilvus/core/client.py"
+        ],
+        "outputs": [
+          "ForensicAuditDispatcher: flush=25.0ms | batch=50 | INSERT, UPDATE, SOFT_DELETE, HARD_DELETE"
+        ],
+        "chart": {
+          "title": "Cobertura Pytest (38 Tests, 1,526 Stmts)",
+          "labels": [
+            "Covered Stmts",
+            "Uncovered Stmts",
+            "Coverage (%)"
+          ],
+          "values": [
+            1041,
+            485,
+            68
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "B",
+            "text": "En el episodio anterior vimos WriteBuffer de veinticinco milisegundos y búsqueda híbrida RRF. Hoy cerramos con trazabilidad forense y pipelines."
+          },
+          {
+            "speaker": "A",
+            "text": "ForensicAuditDispatcher registra cada inserción, actualización y borrado lógico o físico en segundo plano cada veinticinco milisegundos y lotes de cincuenta."
+          }
+        ]
+      },
+      {
+        "title": "export_to_sqlite & WMilvusIngestStep",
+        "commands": [
+          "grep -n 'export_to_sqlite\\|WMilvusIngestStep' src/wmilvus/ -r"
+        ],
+        "outputs": [
+          "export_to_sqlite(limit=10000) | import_from_sqlite(batch_size=500)",
+          "WMilvusIngestStep(batch_size=1000) -> WPipe Pipeline"
+        ],
+        "chart": {
+          "title": "Lotes WSQLite & WPipe (v0.4.8)",
+          "labels": [
+            "import_from_sqlite batch",
+            "WMilvusIngestStep batch",
+            "export_to_sqlite limit"
+          ],
+          "values": [
+            500,
+            1000,
+            10000
+          ],
+          "unit": "items"
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "Además, export_to_sqlite permite respaldos portables de hasta diez mil registros mediante wsqlite, y WMilvusIngestStep integra ingesta por lotes de mil vectores en WPipe."
+          },
+          {
+            "speaker": "C",
+            "text": "Todo respaldado por treinta y ocho tests y sesenta y ocho por ciento de cobertura real. En el cierre vemos qué viene después."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "99_Lo_Que_Viene_Despues_wmilvus.mp4",
+    "series": "wmilvus Roadmap",
+    "episode": "Roadmap",
+    "title": "Lo Que Viene Después en wmilvus",
+    "yt_title": "Lo Que Viene Después en wmilvus v0.4.8: Roadmap y Suite w* #Shorts",
+    "docker_run": "pip install wmilvus==0.4.8",
+    "doi": "https://github.com/wisrovi/wmilvus",
+    "next_ep": "https://github.com/wisrovi/wmilvus",
+    "tags": [
+      "wmilvus",
+      "Milvus",
+      "Roadmap",
+      "Python",
+      "VectorDB",
+      "Shorts"
+    ],
+    "scenes": [
+      {
+        "title": "Resumen Verificado wmilvus v0.4.8",
+        "commands": [
+          "pip install wmilvus==0.4.8",
+          "pytest -q --cov=wmilvus"
+        ],
+        "outputs": [
+          "FieldVector + WriteBuffer(25ms/50) + ForensicAuditDispatcher",
+          "38 tests PASSED | 68% cov (1,041/1,526 stmts) | 18 examples"
+        ],
+        "chart": {
+          "title": "Baseline Verificado wmilvus v0.4.8",
+          "labels": [
+            "Ejemplos",
+            "WriteBuffer (ms)",
+            "Tests Pytest",
+            "WriteBuffer Batch",
+            "Cobertura (%)"
+          ],
+          "values": [
+            18,
+            25,
+            38,
+            50,
+            68
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "En esta serie recorrimos wmilvus cero punto cuatro punto ocho: FieldVector con Pydantic, WriteBuffer de veinticinco milisegundos y cincuenta ítems, auditoría forense, export_to_sqlite y WMilvusIngestStep."
+          },
+          {
+            "speaker": "B",
+            "text": "Lo siguiente en la hoja de ruta es ampliar la cobertura más allá del sesenta y ocho por ciento actual y reforzar la integración nativa con la suite corporativa w*."
+          },
+          {
+            "speaker": "C",
+            "text": "Instálalo hoy con pip install wmilvus igual a cero punto cuatro punto ocho y explora los dieciocho ejemplos en GitHub."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "04_streaming_iter_all_filter_by_partitions.mp4",
+    "series": "wmilvus v0.4.8",
+    "episode": "Ep. 4/5",
+    "title": "Streaming iter_all(), build_filter_expr y Particiones",
+    "yt_title": "Streaming iter_all(), build_filter_expr (9 Operadores) y Particiones | wmilvus v0.4.8 Ep. 4/5 #Shorts",
+    "docker_run": "pip install wmilvus==0.4.8",
+    "doi": "https://github.com/wisrovi/wmilvus",
+    "next_ep": "Ep. 5/5: CLI Click (ping/inspect), AsyncWMilvus y 38 Tests",
+    "tags": [
+      "wmilvus",
+      "Milvus",
+      "Streaming",
+      "Partitions",
+      "Pydantic",
+      "Python",
+      "Shorts"
+    ],
+    "scenes": [
+      {
+        "title": "Streaming iter_all() y Cursor Seguro",
+        "commands": [
+          "grep -n 'def iter_all\\|def build_filter_expr' src/wmilvus/core/client.py"
+        ],
+        "outputs": [
+          "iter_all(batch_size=1000, include_vector=False) -> query_iterator",
+          "filter_by(limit=100) + build_filter_expr (9 operators)"
+        ],
+        "chart": {
+          "title": "Cursor Streaming & Filter Defaults",
+          "labels": [
+            "iter_all batch_size",
+            "filter_by limit",
+            "EXPR_DELETE ID cap",
+            "build_filter_expr ops"
+          ],
+          "values": [
+            1000,
+            100,
+            64,
+            9
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "Cargar colecciones Milvus completas en memoria puede tumbar tus workers. En wmilvus cero punto cuatro punto ocho usamos iter_all con lotes de mil elementos y cierre automático del cursor."
+          },
+          {
+            "speaker": "B",
+            "text": "Además, build_filter_expr traduce nueve operadores seguros como eq, gte, like, contains e in para filter_by con límite por defecto de cien filas."
+          }
+        ]
+      },
+      {
+        "title": "Enrutamiento por Particiones y Esquema",
+        "commands": [
+          "grep -n 'partition_names\\|delete_by_expr\\|add_collection_field' src/wmilvus/core/client.py"
+        ],
+        "outputs": [
+          "partition_names en filter_by, iter_all, search, delete_by_expr",
+          "add_collection_field() para evolución de esquema"
+        ],
+        "chart": {
+          "title": "Partition Routing & Schema Surface",
+          "labels": [
+            "Partition-Aware Paths",
+            "Filter Operators",
+            "Schema Migration Hook"
+          ],
+          "values": [
+            4,
+            9,
+            1
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "Cuatro rutas clave soportan partition_names para aislar consultas y borrados con delete_by_expr, mientras add_collection_field permite evolucionar el esquema."
+          },
+          {
+            "speaker": "C",
+            "text": "En el episodio cinco vemos el CLI de Click con ping e inspect, AsyncWMilvus y los treinta y ocho tests verificados."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "05_cli_async_client_38_unit_tests.mp4",
+    "series": "wmilvus v0.4.8",
+    "episode": "Ep. 5/5",
+    "title": "CLI Click (ping/inspect), AsyncWMilvus y 38 Tests",
+    "yt_title": "CLI Click ping/inspect, AsyncWMilvus y 38 Tests (68% Cov) | wmilvus v0.4.8 Ep. 5/5 #Shorts",
+    "docker_run": "pip install wmilvus==0.4.8",
+    "doi": "https://github.com/wisrovi/wmilvus",
+    "next_ep": "https://github.com/wisrovi/wmilvus",
+    "tags": [
+      "wmilvus",
+      "Milvus",
+      "AsyncIO",
+      "Click",
+      "Pytest",
+      "Python",
+      "Shorts"
+    ],
+    "scenes": [
+      {
+        "title": "CLI Click & AsyncWMilvus",
+        "commands": [
+          "wmilvus --help",
+          "grep -n 'class AsyncWMilvus\\|class ConnectionManager' src/wmilvus/ -r"
+        ],
+        "outputs": [
+          "Commands: ping | inspect <collection> (port=19530)",
+          "AsyncWMilvus (asyncio.to_thread) + ConnectionManager"
+        ],
+        "chart": {
+          "title": "CLI, Ejemplos & Tests Pytest",
+          "labels": [
+            "CLI Subcommands",
+            "Example Folders",
+            "Unit Tests"
+          ],
+          "values": [
+            2,
+            18,
+            38
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "Para no bloquear el event loop en FastAPI, AsyncWMilvus delega operaciones con asyncio punto to_thread junto a ConnectionManager en el puerto diecinueve mil quinientos treinta."
+          },
+          {
+            "speaker": "B",
+            "text": "Y desde terminal, el CLI de Click ofrece wmilvus ping y wmilvus inspect para verificar conectividad y esquemas al instante."
+          }
+        ]
+      },
+      {
+        "title": "38 Tests Unitarios y 68% Cobertura",
+        "commands": [
+          "pytest -q --cov=wmilvus"
+        ],
+        "outputs": [
+          "38 passed in tests/test_wmilvus.py | 1,041 / 1,526 stmts (68%)"
+        ],
+        "chart": {
+          "title": "Cobertura Pytest (38 Tests, 1,526 Stmts)",
+          "labels": [
+            "Covered Stmts",
+            "Uncovered Stmts",
+            "Coverage (%)"
+          ],
+          "values": [
+            1041,
+            485,
+            68
+          ],
+          "unit": ""
+        },
+        "dialogue": [
+          {
+            "speaker": "A",
+            "text": "Todo está respaldado por treinta y ocho tests unitarios en tests barra test_wmilvus punto py con sesenta y ocho por ciento de cobertura, mil cuarenta y una de mil quinientas veintiséis sentencias."
+          },
+          {
+            "speaker": "C",
+            "text": "Instálalo con pip install wmilvus igual a cero punto cuatro punto ocho y explora las dieciocho carpetas de ejemplos en GitHub."
+          }
+        ]
+      }
+    ]
+  }
+]
