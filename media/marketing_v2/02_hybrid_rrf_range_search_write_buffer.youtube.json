@@ -1,0 +1,30 @@
+{
+  "title": "Búsqueda Híbrida RRF, Range Search y WriteBuffer 25ms/50 | wmilvus v0.4.8 Ep. 2/3 #Shorts",
+  "series": "wmilvus v0.4.8",
+  "episode": "Ep. 2/3",
+  "duration_s": 39.85,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Hybrid RRF, Range Search y WriteBuffer 25 ms"
+    },
+    {
+      "time": "00:18",
+      "title": "Hybrid RRF & Range Search"
+    }
+  ],
+  "docker_run": "pip install wmilvus==0.4.8",
+  "doi": "https://github.com/wisrovi/wmilvus",
+  "pinned_comment": "Prueba wOS en 10 segundos:\npip install wmilvus==0.4.8\n\nPaper IEEE & DOI Zenodo: https://github.com/wisrovi/wmilvus\nSiguiente episodio: Ep. 3/3: Forensic Ghost Audit, WSQLite y WPipe",
+  "tags": [
+    "wmilvus",
+    "Milvus",
+    "RRF",
+    "WriteBuffer",
+    "HybridSearch",
+    "Python",
+    "Shorts"
+  ]
+}
