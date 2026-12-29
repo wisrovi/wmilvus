@@ -1,0 +1,30 @@
+{
+  "title": "Auditoría Forense Ghost, export_to_sqlite y WMilvusIngestStep | wmilvus v0.4.8 Ep. 3/3 #Shorts",
+  "series": "wmilvus v0.4.8",
+  "episode": "Ep. 3/3",
+  "duration_s": 43.69,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Forensic Ghost Audit, WSQLite y WPipe"
+    },
+    {
+      "time": "00:20",
+      "title": "export_to_sqlite & WMilvusIngestStep"
+    }
+  ],
+  "docker_run": "pip install wmilvus==0.4.8",
+  "doi": "https://github.com/wisrovi/wmilvus",
+  "pinned_comment": "Prueba wOS en 10 segundos:\npip install wmilvus==0.4.8\n\nPaper IEEE & DOI Zenodo: https://github.com/wisrovi/wmilvus\nSiguiente episodio: 99: Lo que viene después en wmilvus",
+  "tags": [
+    "wmilvus",
+    "Milvus",
+    "WPipe",
+    "WSQLite",
+    "ForensicAudit",
+    "Python",
+    "Shorts"
+  ]
+}
