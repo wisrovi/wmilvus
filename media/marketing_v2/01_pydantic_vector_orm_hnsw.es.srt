@@ -1,0 +1,15 @@
+1
+00:00:02,000 --> 00:00:11,216
+Definir esquemas de Milvus a mano con diccionarios crudos es propenso a errores. En wmilvus cero punto cuatro punto ocho lo resolvemos con Pydantic v2 y FieldVector.
+
+2
+00:00:11,566 --> 00:00:22,966
+Con cinco tipos de métrica, cinco tipos de índice incluyendo HNSW con M igual a dieciséis por defecto, y soporte síncrono y asíncrono con WMilvus y AsyncWMilvus.
+
+3
+00:00:23,316 --> 00:00:33,228
+El repositorio incluye dieciocho carpetas de ejemplos reales y treinta y ocho tests unitarios con sesenta y ocho por ciento de cobertura, mil cuarenta y una de mil quinientas veintiséis sentencias.
+
+4
+00:00:33,578 --> 00:00:40,922
+En el episodio dos vemos búsqueda híbrida RRF, búsqueda por rango y WriteBuffer de veinticinco milisegundos.
