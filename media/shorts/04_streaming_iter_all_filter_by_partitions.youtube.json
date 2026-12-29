@@ -1,0 +1,30 @@
+{
+  "title": "Streaming iter_all(), build_filter_expr (9 Operadores) y Particiones | wmilvus v0.4.8 Ep. 4/5 #Shorts",
+  "series": "wmilvus v0.4.8",
+  "episode": "Ep. 4/5",
+  "duration_s": 46.28,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Streaming iter_all(), build_filter_expr y Particiones"
+    },
+    {
+      "time": "00:23",
+      "title": "Enrutamiento por Particiones y Esquema"
+    }
+  ],
+  "docker_run": "pip install wmilvus==0.4.8",
+  "doi": "https://github.com/wisrovi/wmilvus",
+  "pinned_comment": "Prueba wOS en 10 segundos:\npip install wmilvus==0.4.8\n\nPaper IEEE & DOI Zenodo: https://github.com/wisrovi/wmilvus\nSiguiente episodio: Ep. 5/5: CLI Click (ping/inspect), AsyncWMilvus y 38 Tests",
+  "tags": [
+    "wmilvus",
+    "Milvus",
+    "Streaming",
+    "Partitions",
+    "Pydantic",
+    "Python",
+    "Shorts"
+  ]
+}
