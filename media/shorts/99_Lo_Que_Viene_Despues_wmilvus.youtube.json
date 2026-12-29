@@ -1,0 +1,25 @@
+{
+  "title": "Lo Que Viene Después en wmilvus v0.4.8: Roadmap y Suite w* #Shorts",
+  "series": "wmilvus Roadmap",
+  "episode": "Roadmap",
+  "duration_s": 36.31,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "Lo Que Viene Después en wmilvus"
+    }
+  ],
+  "docker_run": "pip install wmilvus==0.4.8",
+  "doi": "https://github.com/wisrovi/wmilvus",
+  "pinned_comment": "Prueba wOS en 10 segundos:\npip install wmilvus==0.4.8\n\nPaper IEEE & DOI Zenodo: https://github.com/wisrovi/wmilvus\nSiguiente episodio: https://github.com/wisrovi/wmilvus",
+  "tags": [
+    "wmilvus",
+    "Milvus",
+    "Roadmap",
+    "Python",
+    "VectorDB",
+    "Shorts"
+  ]
+}
