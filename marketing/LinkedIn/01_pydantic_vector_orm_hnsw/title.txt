@@ -1,0 +1,1 @@
+Type-Safe Milvus in Python: Pydantic v2 Vector ORM, HNSW & Async Client (v0.4.8)
